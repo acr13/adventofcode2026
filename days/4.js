@@ -38,4 +38,5 @@ for (let i = 0; i < lines.length; i++) {
   p1 += solve(lines[i]);
 }
 const p2 = solve(all);
-console.log(p1, p2);
+
+export const day4 = () => [p1, p2];
